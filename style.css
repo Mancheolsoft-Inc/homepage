@@ -87,6 +87,7 @@ h2::before{content:"";flex:none;width:10px;height:.9em;background:var(--red);cli
 .state.dev{background:#e8ecfb;color:var(--blue)}
 .game.soon{background:transparent;border-style:dashed;box-shadow:none}
 .game.soon p{margin:0}
+.game.soon .shots{margin-top:28px;border-radius:0 0 12px 12px}
 .title-logo{display:block;width:auto;max-width:100%;height:auto;max-height:150px;margin:0 0 16px;filter:drop-shadow(0 6px 10px rgba(20,24,51,.18))}
 
 /* about: spec sheet */
