@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141833">
 <link rel="icon" type="image/png" href="/favicon-64.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>만철소프트 | Mancheolsoft</title>
-<meta name="description" content="만철소프트는 방치형·핵앤슬래시 모바일 RPG를 기획하고 개발하는 게임 개발사입니다. Mancheolsoft develops idle and hack-and-slash mobile RPGs.">
+<meta name="description" content="만철소프트는 모바일 RPG를 직접 기획하고 개발해 서비스하는 게임 개발사입니다. Mancheolsoft designs, develops and operates its own mobile RPGs.">
 <meta property="og:title" content="만철소프트 | Mancheolsoft">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="/style.css">
@@ -29,52 +30,76 @@
 <main>
   <div class="hero">
     <div class="wrap">
-      <div>
+      <div class="copy">
         <h1>
-          <span lang="ko">가만히 둬도<br>자라나는 게임을<br>만듭니다</span>
-          <span lang="en">We make games<br>that keep growing<br>while you're away</span>
+          <span lang="ko">기획부터 운영까지<br>직접 만드는<br>모바일 게임</span>
+          <span lang="en">Mobile games<br>we design, build<br>and run ourselves</span>
         </h1>
         <p class="lead">
-          <span lang="ko">만철소프트는 방치형·핵앤슬래시 모바일 RPG를 직접 기획하고 개발하는 게임 개발사입니다.</span>
-          <span lang="en">Mancheolsoft designs and develops idle and hack-and-slash mobile RPGs.</span>
+          <span lang="ko">만철소프트는 모바일 RPG를 직접 기획하고 개발해 서비스하는 게임 개발사입니다.</span>
+          <span lang="en">Mancheolsoft is a game studio that designs, develops and operates its own mobile RPGs.</span>
         </p>
         <div class="cta">
           <a class="btn primary" href="#games"><span lang="ko">게임 보기</span><span lang="en">See our games</span></a>
-          <a class="btn" href="#contact"><span lang="ko">문의하기</span><span lang="en">Contact us</span></a>
+          <a class="btn ghost" href="#contact"><span lang="ko">문의하기</span><span lang="en">Contact us</span></a>
         </div>
       </div>
-      <div class="idle" aria-live="off">
-        <p class="cap"><span lang="ko">이 페이지를 보는 동안 쌓인 골드</span><span lang="en">Gold earned while you read this page</span></p>
-        <p class="num" id="gold">12,480</p>
-        <p class="rate" id="rate">+70 / sec</p>
-        <button type="button" id="tap"><span lang="ko">탭해서 더 빠르게</span><span lang="en">Tap to speed it up</span></button>
-      </div>
+      <svg class="mark" viewBox="0 0 338 298" role="img" aria-label="Mancheolsoft">
+        <path class="p-l" fill="#d90416" d="M0 0h45l35 42v256H0z"/>
+        <path class="p-r" fill="#d90416" d="M293 0h45v298h-80V42z"/>
+        <path class="p-s" fill="#d90416" d="M92 48l68 75-38 41-30-33z"/>
+        <path class="p-c" fill="#304ba2" d="M246 48v84l-36 46 36 43v77L130 173z"/>
+      </svg>
     </div>
   </div>
 
   <section id="games">
     <div class="wrap">
-      <h2><span lang="ko">게임</span><span lang="en">Games</span></h2>
+      <h2><span lang="ko">만든 게임</span><span lang="en">Our games</span></h2>
       <div class="games">
         <article class="game">
-          <span class="state live"><span lang="ko">서비스 중</span><span lang="en">Live</span></span>
-          <h3><span lang="ko">쩔구 키우기</span><span lang="en">Raise GooGoo</span></h3>
+          <div class="game-head">
+            <span class="state live"><span lang="ko">서비스 중</span><span lang="en">Live</span></span>
+            <h3><span lang="ko">쩔구 키우기</span><span lang="en">Raise GooGoo</span></h3>
+          </div>
           <p>
-            <span lang="ko">유튜버 '쩔템'의 반려 비둘기 '쩔구'가 모기 군단과 전쟁을 벌이는 모기 박멸 핵앤슬래시 RPG. 자동 전투와 방치형 성장으로 시간이 지날수록 강해집니다. Google Play와 App Store에서 내려받을 수 있습니다.</span>
-            <span lang="en">A mosquito-swatting hack-and-slash RPG starring GooGoo, the pet pigeon of YouTuber Jjeoltem, who takes on endless swarms. Auto-battle and idle growth make him stronger over time. Available on Google Play and the App Store.</span>
+            <span lang="ko">유튜버 '쩔템'의 반려 비둘기 '쩔구'가 모기 군단과 전쟁을 벌이는 모기 박멸 핵앤슬래시 RPG. 자동 전투로 쉬지 않고 성장합니다.</span>
+            <span lang="en">A mosquito-swatting hack-and-slash RPG starring GooGoo, a YouTuber's pet pigeon, who takes on endless swarms. Auto-battle keeps him growing.</span>
           </p>
           <div class="cta">
             <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mancheolsoft.googoo" rel="noopener"><span lang="ko">Google Play에서 다운로드</span><span lang="en">Get it on Google Play</span></a>
             <a class="btn primary" href="https://apps.apple.com/kr/app/%EC%A9%94%EA%B5%AC-%ED%82%A4%EC%9A%B0%EA%B8%B0-%EB%B0%A9%EC%B9%98%ED%98%95-rpg/id6759635723" rel="noopener"><span lang="ko">App Store에서 다운로드</span><span lang="en">Download on the App Store</span></a>
             <a class="btn" href="/privacy/"><span lang="ko">개인정보처리방침</span><span lang="en">Privacy Policy</span></a>
           </div>
+          <ul class="shots" lang="ko" tabindex="0" aria-label="쩔구 키우기 스크린샷">
+            <li><img src="/assets/googoo/ko/01_title.jpg" alt="쩔구 키우기 스크린샷: 타이틀 화면" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/ko/02_battle.jpg" alt="쩔구 키우기 스크린샷: 손 놓고 있어도 쓸어담는 자동 전투" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/ko/03_equip.jpg" alt="쩔구 키우기 스크린샷: 비둘기한테 장비 셋팅이라니, 근데 이게 진짜 핵이다" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/ko/04_summon.jpg" alt="쩔구 키우기 스크린샷: 30연차 한 방에 신화 등급 등장" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/ko/05_pet.jpg" alt="쩔구 키우기 스크린샷: 펫까지 모으면 화력이 두 배" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/ko/06_skill.jpg" alt="쩔구 키우기 스크린샷: 스킬 한 방에 화면이 싹 비워진다" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/ko/07_habitat.jpg" alt="쩔구 키우기 스크린샷: 서식지 털어서 성장 재료 쓸어담기" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/ko/08_ranking.jpg" alt="쩔구 키우기 스크린샷: 전국 비둘기 순위 1위는 나야 나" width="540" height="960" loading="lazy" decoding="async"></li>
+          </ul>
+          <ul class="shots" lang="en" tabindex="0" aria-label="Raise GooGoo screenshots">
+            <li><img src="/assets/googoo/en/01_title.jpg" alt="Raise GooGoo screenshot: Title screen" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/en/02_battle.jpg" alt="Raise GooGoo screenshot: It clears the field while you are away" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/en/03_equip.jpg" alt="Raise GooGoo screenshot: Gear on a pigeon? Turns out it slaps" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/en/04_summon.jpg" alt="Raise GooGoo screenshot: One 30x pull and a Mythic drops" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/en/05_pet.jpg" alt="Raise GooGoo screenshot: Collect every pet and double your power" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/en/06_skill.jpg" alt="Raise GooGoo screenshot: One skill and the screen is clear" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/en/07_habitat.jpg" alt="Raise GooGoo screenshot: Raid the habitats, farm growth materials" width="540" height="960" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/googoo/en/08_ranking.jpg" alt="Raise GooGoo screenshot: Global ranking: climb to the top" width="540" height="960" loading="lazy" decoding="async"></li>
+          </ul>
         </article>
         <article class="game soon">
-          <span class="state dev"><span lang="ko">개발 중</span><span lang="en">In development</span></span>
-          <h3>망한 왕국 살리기</h3>
+          <div class="game-head">
+            <span class="state dev"><span lang="ko">개발 중</span><span lang="en">In development</span></span>
+            <h3>망한 왕국 살리기</h3>
+          </div>
           <p>
-            <span lang="ko">무너진 왕국을 되살리는 세로형 모바일 방치형 RPG를 만들고 있습니다.</span>
-            <span lang="en">A vertical idle RPG about bringing a fallen kingdom back to life.</span>
+            <span lang="ko">무너진 왕국을 다시 일으키는 세로형 모바일 RPG를 만들고 있습니다.</span>
+            <span lang="en">A vertical mobile RPG about raising a fallen kingdom back up.</span>
           </p>
         </article>
       </div>
@@ -102,6 +127,7 @@
   <section id="contact">
     <div class="wrap">
       <h2><span lang="ko">문의</span><span lang="en">Contact</span></h2>
+      <p class="sub"><span lang="ko">사업·제휴 제안은 사업 메일로, 게임 이용·결제·계정 삭제 문의는 고객 지원 메일로 보내 주세요.</span><span lang="en">Send partnership proposals to the business address, and questions about gameplay, purchases or account deletion to the support address.</span></p>
       <div class="contact">
         <div class="box"><b><span lang="ko">사업·제휴 문의</span><span lang="en">Business inquiries</span></b><a href="mailto:mancheolsoft@mancheol.io">mancheolsoft@mancheol.io</a></div>
         <div class="box"><b><span lang="ko">고객 지원·개인정보 요청</span><span lang="en">Support and privacy requests</span></b><a href="mailto:help.mancheolsoft@mancheol.io">help.mancheolsoft@mancheol.io</a></div>
