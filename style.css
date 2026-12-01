@@ -73,4 +73,4 @@ footer a{color:var(--mute)}
   .idle{box-shadow:0 0 0 1px var(--ink),6px 6px 0 var(--red)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover,.idle button:active{transform:none}}
-.brand img{display:block;height:23px;width:auto}
+.brand img{display:block;height:26px;width:auto}
