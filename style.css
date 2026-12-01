@@ -17,7 +17,6 @@ a{color:var(--blue)}
 .top{position:sticky;top:0;z-index:20;background:rgba(246,247,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;letter-spacing:-.01em}
-.brand i{display:block;width:22px;height:22px;background:linear-gradient(135deg,var(--red) 0 50%,var(--blue) 50% 100%);border-radius:5px}
 .nav{display:flex;align-items:center;gap:22px}
 .nav a{color:var(--mute);text-decoration:none;font-size:15px;font-weight:500}
 .nav a:hover{color:var(--ink)}
@@ -74,3 +73,4 @@ footer a{color:var(--mute)}
   .idle{box-shadow:0 0 0 1px var(--ink),6px 6px 0 var(--red)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover,.idle button:active{transform:none}}
+.brand img{display:block;height:23px;width:auto}
